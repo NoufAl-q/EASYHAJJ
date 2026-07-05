@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Easy Hajj | Packages</title>
+    <link rel="stylesheet" href="Style.css">
+
+    <script defer>
+        function bookNow(packageName) {
+            alert("You have selected: " + packageName + "\nPlease proceed to the book Now page.");
+        }
+
+        function filterPackages() {
+            const input = document.getElementById("searchInput").value.toLowerCase();
+            const packages = document.getElementsByClassName("package-card");
+
+            for (let i = 0; i < packages.length; i++) {
+                const title = packages[i].getElementsByTagName("h3")[0].innerText.toLowerCase();
+                if (title.includes(input)) {
+                    packages[i].style.display = "block";
+                } else {
+                    packages[i].style.display = "none";
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Easy Hajj</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="packages.html">Campaigns</a></li>
+                <li><a href="booking.php">Book Now</a></li>
+                <li><a href="manage_bookings.php">Manage booking</a></li>
+                <li><a href="contact.html">Contact US</a></li>
+            </ul>
+        </nav>
+    </header>
+	
+
+    <!-- Package Section -->
+    <main>
+        <section class="packages">
+            <h2>Packages Categories</h2>
+            <p>Adjust the booking to your needs. We offer pilgrims a variety of Hajj packages provided by authorized service provider companies, ensuring a seamless Hajj experience.</p>
+
+            <!-- Search bar -->
+            <input type="text" id="searchInput" onkeyup="filterPackages()" placeholder="Search for a package...">
+
+            <!-- Package cards -->
+            <div class="packages-container">
+                <div class="package-card">
+                    <h3>Package (1)</h3>
+                    <p><strong>Price:</strong> 10,366.10 SAR</p>
+                    <p>Upgraded camps in Mina with shared accommodation and high-quality service.</p>
+                    <button onclick="bookNow('Package (1)')">Book Now</button>
+                </div>
+
+                <div class="package-card">
+                    <h3>Package (2)</h3>
+                    <p><strong>Price:</strong> 8,092.55 SAR</p>
+                    <p>Al-Diyafah camps in Mina offering shared accommodation.</p>
+                    <button onclick="bookNow('Package (2)')">Book Now</button>
+                </div>
+
+                <div class="package-card">
+                    <h3>Package (3)</h3>
+                    <p><strong>Price:</strong> 13,150.25 SAR</p>
+                    <p>Six towers near Jamarat Bridge with shared accommodation.</p>
+                    <button onclick="bookNow('Package (3)')">Book Now</button>
+                </div>
+
+                <div class="package-card">
+                    <h3>Kidana Al-Wadi Towers</h3>
+                    <p><strong>Price:</strong> 12,537.30 SAR</p>
+                    <p>Luxurious towers with modern facilities and shared accommodation.</p>
+                    <button onclick="bookNow('Kidana Al-Wadi Towers')">Book Now</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Easy Hajj. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,380 @@
+/* General Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #fcfbf7;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header and Navigation (used in all files) */
+header {
+    font-family: Georgia, serif;
+    font-size: 1.5em;
+    background-image: url("2-Saudi-Arabia-Launches-Hajj-Packages-for-Domestic-Pilgrims-via-Nusuk-App-1024x341.png");
+    background-color: #1e1403;
+    font-display:block ;
+    color: #e6cea5;
+    padding:60px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items:baseline;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 4em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.914);
+
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.751);
+}
+
+nav a {
+    color: #ede9da;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a07b45;
+}
+
+/* Welcome Section (index.html) */
+.welcome {
+    background-image: url(14-Over-3-Million-Worshippers-Gathered-at-Two-Holy-Mosques-on-27th-Night-of-Ramadan-1024x682.png);
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ede9da;
+    padding: 0 20px;
+}
+
+.welcome h2 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.welcome p {
+    font-size: 1.2em;
+    max-width: 600px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* Packages Section (packages.html) */
+.packages {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.packages h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #ada089;
+}
+
+.packages p {
+    font-size: 1.1em;
+    margin-bottom: 30px;
+    color: #444;
+}
+
+#searchInput {
+    padding: 10px;
+    width: 80%;
+    max-width: 400px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-bottom: 40px;
+    font-size: 14px;
+}
+
+.packages-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    justify-items: center;
+}
+
+.package-card {
+    background-color: #000000a3;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 300px;
+    transition: transform 0.3s;
+    box-shadow: 0 4px 8px rgba(96, 67, 36, 0.727);
+}
+
+.package-card:hover {
+    transform: scale(1.03);
+}
+
+.package-card h3 {
+    color: #ada089;
+    margin-bottom: 10px;
+}
+
+.package-card p {
+    margin: 10px 0;
+    color: #968061;
+}
+
+.package-card button {
+    background-color: #d6a6689d;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.package-card button:hover {
+    background-color: #bcb3ab;
+}
+
+/* Contact Form (contact.html) */
+.contact-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #000000a3;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(96, 67, 36, 0.727);
+}
+
+.contact-container h2 {
+    text-align: center;
+    color: #ada089;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-size: 14px;
+    color: #968061;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #EADDCA;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    height: 150px;
+    resize: none;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #d6a6689d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #bcb3ab;
+}
+
+/* Booking Form (booking.php) */
+.reservation-form {
+    width: 100%;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #000000a3;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(96, 67, 36, 0.727);
+}
+
+.reservation-form h1 {
+    text-align: center;
+    color: #ada089;
+    margin-bottom: 20px;
+}
+
+.reservation-form label {
+    font-size: 14px;
+    color: #968061;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.reservation-form input,
+.reservation-form textarea,
+.reservation-form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.reservation-form textarea {
+    height: 100px;
+    resize: none;
+}
+
+.reservation-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #d6a6689d;
+    color: #d6a6689d;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.reservation-form button:hover {
+    background-color: #bcb3ab;
+}
+
+/* Manage Bookings (manage_bookings.php) */
+
+main {
+    padding: 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+main h1 {
+    text-align: center;
+    color: #795627e0;
+    margin-bottom: 20px;
+}
+
+main form {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 60px;
+}
+
+main form label {
+    font-size: 20px;
+    color: #6e4612c2;
+    margin-right: 10px;
+}
+
+main form input[type="text"] {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+main form input[type="submit"] {
+    padding: 8px 20px;
+    background-color: #8e753fd8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+main form input[type="submit"]:hover {
+    background-color: #bcb3ab;
+}
+
+main table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+main table th,
+main table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+main table th {
+    background-color: #000000a3;
+    color: white;
+}
+
+main table td form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+main table td form input[type="text"],
+main table td form textarea,
+main table td form select {
+    padding: 5px;
+    border: 1px solid #6e4612c2;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+main table td form textarea {
+    height: 60px;
+}
+
+main table td form input[type="submit"] {
+    padding: 5px 10px;
+    font-size: 14px;
+}
+
+main table td a {
+    color: #6e4612c2;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+main table td a:hover {
+    text-decoration: underline;
+}
+
+/* Footer (used in all files) */
+footer {
+    background-color: #202327;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    color: #fdebd0;
+}
+
